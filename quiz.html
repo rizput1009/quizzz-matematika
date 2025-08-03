@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Main Kuis</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="game-container">
+      <h1>🎯 Kuis MathQuest</h1>
+      <div id="quiz-box">
+        <h2 id="question-text"></h2>
+        <div id="answer-buttons"></div>
+        <button id="next-btn" class="hidden">Soal Selanjutnya</button>
+      </div>
+      <div id="result" class="hidden">
+        <h2 id="score-text"></h2>
+        <button onclick="location.reload()">🔁 Ulangi</button>
+      </div>
+    </div>
+    <script src="script-quiz.js"></script>
+  </body>
+</html>
